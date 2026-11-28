@@ -1,0 +1,11 @@
+[
+{"type":"header","version":"5.2.3","comment":"Export to JSON plugin for phpMyAdmin"},
+{"type":"database","name":"campus_facility_report"},
+{"type":"table","name":"fasilitas","database":"campus_facility_report","data":
+[
+{"id_fasilitas":"1","nama_fasilitas":"Toilet Gedung A","jenis_fasilitas":"Toilet","lokasi":"Gedung A Lt.1","spesifikasi":"{\"air_bersih\": true, \"jenis_kloset\": \"duduk\", \"jumlah_bilik\": 3}"},
+{"id_fasilitas":"2","nama_fasilitas":"WiFi Gedung B","jenis_fasilitas":"Jaringan Internet","lokasi":"Gedung B","spesifikasi":"{\"ssid\": \"Campus-WiFi-B\", \"bandwidth\": \"100 Mbps\", \"frekuensi\": [\"2.4GHz\", \"5GHz\"], \"jumlah_access_point\": 4}"},
+{"id_fasilitas":"3","nama_fasilitas":"Lab Komputer 1","jenis_fasilitas":"Laboratorium Komputer","lokasi":"Gedung C","spesifikasi":"{\"ram\": \"16GB\", \"prosesor\": \"Intel Core i5\", \"software\": [\"VS Code\", \"MySQL\", \"XAMPP\"], \"jumlah_pc\": 45}"}
+]
+}
+]
