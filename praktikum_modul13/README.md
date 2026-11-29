@@ -1,6 +1,6 @@
 # Praktikum Modul 13: Implementasi Migrasi Selektif Basis Data (Polyglot Persistence)
 
-**Kelompok:** Veldora (Kelas 1C — D4 TRPL Politeknik Negeri Madiun)  
+**Kelompok:** Veldora (Kelas 1C - D4 TRPL Politeknik Negeri Madiun)  
 **Proyek:** Sistem Informasi Pelaporan Kerusakan Fasilitas Kampus (`campus_facility_report`)  
 **DBMS Sumber:** MySQL 8.4.6  
 **DBMS Tujuan:** ArangoDB 3.12.13 Enterprise Edition (Document Database)
