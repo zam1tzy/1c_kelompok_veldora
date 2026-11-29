@@ -18,3 +18,9 @@
 - `target-dbms/crud/`: Script pengujian operasi Create, Read, Update, dan Delete (AQL).
 - `target-dbms/workload-query/`: Query workload filter atribut di dalam nested object `spesifikasi`.
 - `evidence/screenshots/`: Bukti tangkapan layar hasil migrasi, CRUD, workload, dan Explain (`IndexNode`).
+
+## Alasan Keputusan Migrasi
+Alasan utama kelompok kami memigrasikan Tabel `fasilitas` yang awalnya masih terorganisir pada DBMS MySQL kedalam DBMS ArangoDB.
+Hal ini kami putuskan dikarenakan Tabel Fasilitas adalah suatu variabel yang dimana data didalamnya membutuhkan fleksibilitas yang cukup tinggi,
+Atributnya yakni `spesifikasi` memiliki variasi yang cukup banyak dan kopleks antar jenis fasilitas mendorong adanya migrasi yang kami lakukan pula,
+Juga berbanding terbalik dengan Tabel lain yang membutuhkan konsistensi data dan juga relasi antar tabel yang cukup akurat.
