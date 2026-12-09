@@ -19,6 +19,6 @@
 ## 3. Relasi Antar Entitas
 * `user (1) -> (N) laporan` melalui `id_user`
 * `kategori_kerusakan (1) -> (N) laporan` melalui `id_kategori`
-* `fasilitas (1) -> (N) laporan` melalui `id_fasilitas` (relasi logis lintas DBMS MySQL - ArangoDB)
+* `fasilitas (1) -> (N) laporan` melalui `id_fasilitas`
 * `laporan (1) -> (N) penanganan` melalui `id_laporan`
 * `petugas (1) -> (N) penanganan` melalui `id_petugas`
