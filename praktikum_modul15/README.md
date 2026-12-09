@@ -1,6 +1,6 @@
 # Praktikum Modul 15 - Proyek Perancangan Basis Data
 
-Dokumentasi finalisasi rancangan basis data dan unjuk kerja CRUD pada DBMS tujuan untuk proyek PjBL **Sistem Informasi Pelaporan Kerusakan Fasilitas Kampus (`campus_facility_report`)**, mata kuliah Praktik Basis Data (`RPL24108`).
+Dokumentasi finalisasi rancangan basis data dan unjuk kerja CRUD pada DBMS tujuan untuk proyek PjBL **Sistem Informasi Pelaporan Kerusakan Fasilitas Kampus (`campus_facility_report`)**, mata kuliah Praktik Basis Data.
 
 ## Identitas Kelompok
 * **Kelompok:** Kelompok Veldora (Kelas 1C, D4 TRPL Politeknik Negeri Madiun)
