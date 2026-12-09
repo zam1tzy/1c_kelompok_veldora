@@ -1,0 +1,52 @@
+// Modul 15: Skrip Unjuk Kerja CRUD di ArangoDB 3.12.13
+// Database: campus_facility_report | Collection: fasilitas
+// Index: Persistent Index pada ["jenis_fasilitas", "lokasi"]
+
+// 1. SELECT - Saring data hasil migrasi (F003 Lab Komputer 1)
+FOR f IN fasilitas
+  FILTER f.jenis_fasilitas == "Laboratorium Komputer"
+     AND f.lokasi == "Gedung C"
+  RETURN {
+    kode: f._key,
+    nama: f.nama_fasilitas,
+    lokasi: f.lokasi,
+    spesifikasi: f.spesifikasi
+  }
+
+// 2. INSERT - Tambah 1 dokumen uji baru (F004)
+INSERT {
+  _key: "F004",
+  id_fasilitas: 4,
+  nama_fasilitas: "Proyektor Ruang Teori 1",
+  jenis_fasilitas: "Proyektor",
+  lokasi: "Gedung B Lt.2",
+  spesifikasi: {
+    merk: "Epson",
+    resolusi: "Full HD",
+    kondisi: "Baik"
+  }
+} INTO fasilitas
+RETURN NEW
+
+// 3. UPDATE - Ubah lokasi dan kondisi spesifikasi dokumen F004
+UPDATE "F004" WITH {
+  lokasi: "Gedung B Lt.3",
+  spesifikasi: {
+    kondisi: "Perlu Perbaikan"
+  }
+} INTO fasilitas
+RETURN { lama: OLD, baru: NEW }
+
+// 4. DELETE - Hapus dokumen uji F004
+REMOVE "F004" INTO fasilitas
+RETURN OLD
+
+// 5. Verifikasi SELECT - harusnya hanya 3 data F001-F003
+FOR f IN fasilitas
+  SORT f.id_fasilitas ASC
+  RETURN {
+    kode: f._key,
+    nama: f.nama_fasilitas,
+    jenis: f.jenis_fasilitas,
+    lokasi: f.lokasi
+  }

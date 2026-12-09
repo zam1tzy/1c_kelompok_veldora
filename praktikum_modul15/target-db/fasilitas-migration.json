@@ -1,0 +1,43 @@
+[
+  {
+    "_key": "F001",
+    "id_fasilitas": 1,
+    "nama_fasilitas": "Toilet Gedung A",
+    "jenis_fasilitas": "Toilet",
+    "lokasi": "Gedung A Lt.1",
+    "spesifikasi": {
+      "jumlah_bilik": 4,
+      "ketersediaan_air": "Lancar",
+      "ventilasi": "Exhaust Fan"
+    }
+  },
+  {
+    "_key": "F002",
+    "id_fasilitas": 2,
+    "nama_fasilitas": "WiFi Gedung B",
+    "jenis_fasilitas": "Jaringan Internet",
+    "lokasi": "Gedung B",
+    "spesifikasi": {
+      "ssid": "PNM-Campus-B",
+      "kecepatan_mbps": 100,
+      "jumlah_ap": 3
+    }
+  },
+  {
+    "_key": "F003",
+    "id_fasilitas": 3,
+    "nama_fasilitas": "Lab Komputer 1",
+    "jenis_fasilitas": "Laboratorium Komputer",
+    "lokasi": "Gedung C",
+    "spesifikasi": {
+      "jumlah_pc": 45,
+      "ram": "16GB",
+      "prosesor": "Intel Core i5",
+      "software": [
+        "VS Code",
+        "MySQL",
+        "XAMPP"
+      ]
+    }
+  }
+]
